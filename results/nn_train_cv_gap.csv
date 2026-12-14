@@ -1,0 +1,8 @@
+model,training log loss,CV log loss,gap (CV - training)
+"LR, all 50 features (final model)",0.600967,0.599482,-0.001485
+"Random forest, tuned",0.589107,0.601880,0.012773
+"Gradient boosting, tuned",0.582651,0.601854,0.019203
+MLP (50 features),0.595912,0.602066,0.006154
+LSTM + context,0.601811,0.602454,0.000643
+"LR, 10-game averages",0.621487,0.623391,0.001904
+"LSTM, form only",0.603407,0.610408,0.007001

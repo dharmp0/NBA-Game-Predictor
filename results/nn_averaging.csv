@@ -1,0 +1,4 @@
+CV log loss,model A,model B,log loss diff (A-B),CI low,CI high,acc diff (A-B),acc CI low,acc CI high,only A right,only B right,McNemar p,A better?
+0.599860,LR + MLP (50 features),"LR, all 50 features (final model)",0.000378,-0.000246,0.000960,0.000842,-0.001231,0.002915,151,138,0.480325,no clear difference
+0.599289,LR + LSTM + context,"LR, all 50 features (final model)",-0.000193,-0.000859,0.000433,0.000583,-0.002008,0.003111,212,203,0.694587,no clear difference
+0.601380,"LR + LSTM, form only","LR, all 50 features (final model)",0.001898,0.000711,0.002941,0.000324,-0.003111,0.003822,394,389,0.886343,"no, worse"

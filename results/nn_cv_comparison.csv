@@ -1,0 +1,10 @@
+model,CV log loss,"one network, mean","one network, std","one network, best","one network, worst"
+"LR, all 50 features (final model)",0.599482,,,,
+LSTM + context,0.600703,0.602454,0.001013,0.601538,0.603885
+MLP (50 features),0.601622,0.602066,0.000251,0.601785,0.602469
+"LR, 40-game averages of LSTM inputs",0.605621,,,,
+"LSTM, form only",0.608488,0.610408,0.000710,0.609485,0.611247
+"LR, 20-game averages of LSTM inputs",0.610818,,,,
+"LR, 39 form features",0.612589,,,,
+"LR, 10-game averages of LSTM inputs",0.622207,,,,
+"LR, 10-game averages",0.623391,,,,

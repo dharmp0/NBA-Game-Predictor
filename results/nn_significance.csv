@@ -1,0 +1,15 @@
+data,model A,model B,log loss diff (A-B),CI low,CI high,acc diff (A-B),acc CI low,acc CI high,only A right,only B right,McNemar p,A better?
+CV,MLP (50 features),"LR, all 50 features (final model)",0.002140,0.000919,0.003292,0.000259,-0.002980,0.003434,322,318,0.905616,"no, worse"
+CV,LSTM + context,"LR, all 50 features (final model)",0.001222,-0.000110,0.002464,-0.000777,-0.004535,0.002915,417,429,0.705315,no clear difference
+CV,"LSTM, form only","LR, 10-game averages",-0.014903,-0.017823,-0.011930,0.020019,0.013667,0.026628,1325,1016,0.000000,yes
+CV,"LSTM, form only","LR, 10-game averages of LSTM inputs",-0.013719,-0.016673,-0.010870,0.018594,0.012632,0.024684,1289,1002,0.000000,yes
+CV,"LSTM, form only","LR, 20-game averages of LSTM inputs",-0.002330,-0.004701,-0.000093,0.002786,-0.002656,0.008034,863,820,0.305937,yes
+CV,"LSTM, form only","LR, 40-game averages of LSTM inputs",0.002867,0.000678,0.005094,-0.000194,-0.005186,0.004994,782,785,0.959707,"no, worse"
+CV,"LSTM, form only","LR, 39 form features",-0.004101,-0.006912,-0.001443,0.004341,-0.001427,0.009653,1009,942,0.135097,yes
+test,MLP (50 features),"LR, all 50 features (final model)",-0.001022,-0.002656,0.000709,0.002805,-0.002163,0.007984,74,61,0.301683,no clear difference
+test,LSTM + context,"LR, all 50 features (final model)",-0.001357,-0.003346,0.000756,-0.005179,-0.010364,0.000869,77,101,0.084434,no clear difference
+test,"LSTM, form only","LR, 10-game averages",-0.014405,-0.019656,-0.008914,0.025032,0.014237,0.036259,400,284,0.000010,yes
+test,"LSTM, form only","LR, 10-game averages of LSTM inputs",-0.015775,-0.021163,-0.010556,0.023090,0.012948,0.033664,390,283,0.000042,yes
+test,"LSTM, form only","LR, 20-game averages of LSTM inputs",-0.005746,-0.009661,-0.001942,0.010358,0.001721,0.018995,227,179,0.019559,yes
+test,"LSTM, form only","LR, 40-game averages of LSTM inputs",-0.001964,-0.005955,0.002011,0.002374,-0.006479,0.010148,199,188,0.611280,no clear difference
+test,"LSTM, form only","LR, 39 form features",-0.006587,-0.012020,-0.001425,0.005611,-0.004106,0.015322,276,250,0.275676,yes
